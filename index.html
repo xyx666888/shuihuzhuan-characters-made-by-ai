@@ -768,7 +768,21 @@ views.forEach(view=>{
  one('.prev',view).onclick=e=>{e.preventDefault();move(-1)};
  one('.next',view).onclick=e=>{e.preventDefault();move(1)};
  one('.close',view).onclick=e=>{e.preventDefault();exit()};
- one('.zoomBtn',view).onclick=()=>zoom(view);
+ const zoomButton=one('.zoomBtn',view);
+ zoomButton.onclick=()=>zoom(view);
+ // A fast tap right after a swipe can finish without a synthesized click.
+ let tapStart=null;
+ zoomButton.addEventListener('touchstart',e=>{
+   tapStart=e.touches.length===1?e.touches[0]:null;
+ },{passive:true});
+ zoomButton.addEventListener('touchend',e=>{
+   const start=tapStart,end=e.changedTouches[0];
+   tapStart=null;
+   if(!start||!end||!e.cancelable||start.identifier!==end.identifier||e.touches.length)return;
+   if(Math.hypot(end.clientX-start.clientX,end.clientY-start.clientY)>12)return;
+   e.preventDefault();
+   zoom(view);
+ },{passive:false});
 
  stage.addEventListener('touchstart',e=>{
    down=e.touches.length===1&&!stage.classList.contains('zoom')?[e.touches[0].clientX,e.touches[0].clientY]:null;
