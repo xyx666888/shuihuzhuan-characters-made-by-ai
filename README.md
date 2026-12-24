@@ -6,13 +6,13 @@
 
 ## 创作自述
 
-画这套图时，我想让人遮住题字，也能从动作认出画里的人。林冲在风雪里压住斗笠，朱仝俯身递出一盏兔儿灯，时迁则在刚抱到雁翎甲的那一刻回头。三个人心里牵挂的事不同，眼神和姿态也就不同。
+画这套图时，我想让人遮住题字，也能从动作认出画里的人。林冲迎着风雪推开庙门，枪尖直指门外，朱仝俯身递出一盏兔儿灯，时迁则在刚抱到雁翎甲的那一刻回头。三个人心里牵挂的事不同，眼神和姿态也就不同。
 
 我选了鲁智深在野猪林横身护人的一幕来定下画风。后面的画沿用这张的手绘线条、动漫明暗与水墨留白，让每位人物有自己的脸、身形和场景。部分画面取材于小说情节，部分是依据绰号、职业与性格设计的想象场景。
 
 | [006 · 豹子头 林冲](https://xyx666888.github.io/shuihuzhuan-characters-made-by-ai/#v6) | [012 · 美髯公 朱仝](https://xyx666888.github.io/shuihuzhuan-characters-made-by-ai/#v12) | [107 · 鼓上蚤 时迁](https://xyx666888.github.io/shuihuzhuan-characters-made-by-ai/#v107) |
 | :---: | :---: | :---: |
-| [![林冲踏雪回望](./原图/006-林冲.png)](https://xyx666888.github.io/shuihuzhuan-characters-made-by-ai/#v6) | [![朱仝递出兔儿灯](./原图/012-朱仝.png)](https://xyx666888.github.io/shuihuzhuan-characters-made-by-ai/#v12) | [![时迁夜盗甲](./原图/107-时迁.png)](https://xyx666888.github.io/shuihuzhuan-characters-made-by-ai/#v107) |
+| [![林冲推开山神庙大门，挺枪迎敌](./原图/006-林冲.png)](https://xyx666888.github.io/shuihuzhuan-characters-made-by-ai/#v6) | [![朱仝递出兔儿灯](./原图/012-朱仝.png)](https://xyx666888.github.io/shuihuzhuan-characters-made-by-ai/#v12) | [![时迁夜盗甲](./原图/107-时迁.png)](https://xyx666888.github.io/shuihuzhuan-characters-made-by-ai/#v107) |
 
 ## 看图与分享
 

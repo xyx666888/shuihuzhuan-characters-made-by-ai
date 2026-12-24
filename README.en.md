@@ -6,13 +6,13 @@ This AI-illustrated collection follows the Liangshan ranking in *Water Margin*, 
 
 ## Artist’s note
 
-I wanted each hero to be recognizable even with the lettering covered. Lin Chong holds down his hat against the snow. Zhu Tong leans forward with a rabbit lantern. Shi Qian glances back just as he gets the armor under his arm. What matters to each man in that moment comes through in his eyes and posture.
+I wanted each hero to be recognizable even with the lettering covered. Lin Chong pushes the temple door open and levels his spear into the blizzard. Zhu Tong leans forward with a rabbit lantern. Shi Qian glances back just as he gets the armor under his arm. What matters to each man in that moment comes through in his eyes and posture.
 
 I chose Lu Zhishen shielding a friend in Wild Boar Forest as the visual reference for the series. The portraits share the same ink lines, anime shading and open space of Chinese ink painting. Each has its own face, physique and setting. Some scenes come from the novel, while others draw on a character’s nickname, trade or temperament.
 
 | [006 · Lin Chong](https://xyx666888.github.io/shuihuzhuan-characters-made-by-ai/#v6) | [012 · Zhu Tong](https://xyx666888.github.io/shuihuzhuan-characters-made-by-ai/#v12) | [107 · Shi Qian](https://xyx666888.github.io/shuihuzhuan-characters-made-by-ai/#v107) |
 | :---: | :---: | :---: |
-| [![Lin Chong looking back in the snow](./原图/006-林冲.png)](https://xyx666888.github.io/shuihuzhuan-characters-made-by-ai/#v6) | [![Zhu Tong offering a rabbit lantern](./原图/012-朱仝.png)](https://xyx666888.github.io/shuihuzhuan-characters-made-by-ai/#v12) | [![Shi Qian stealing the armor at night](./原图/107-时迁.png)](https://xyx666888.github.io/shuihuzhuan-characters-made-by-ai/#v107) |
+| [![Lin Chong at the temple door with his spear drawn](./原图/006-林冲.png)](https://xyx666888.github.io/shuihuzhuan-characters-made-by-ai/#v6) | [![Zhu Tong offering a rabbit lantern](./原图/012-朱仝.png)](https://xyx666888.github.io/shuihuzhuan-characters-made-by-ai/#v12) | [![Shi Qian stealing the armor at night](./原图/107-时迁.png)](https://xyx666888.github.io/shuihuzhuan-characters-made-by-ai/#v107) |
 
 ## Browse and share
 
